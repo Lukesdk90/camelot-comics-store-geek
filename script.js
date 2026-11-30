@@ -3,12 +3,12 @@
 // descripción, precio e imagen para actualizar el catálogo sin tocar el HTML.
 
 const geekProducts = [
-  { id: 1, title: "Batman: El largo Halloween", category: "Cómics", description: "Una historia clásica de misterio y crimen en Gotham.", price: 28900, image: "https://placehold.co/600x420/202536/f2b84b?text=BATMAN%0AEL+LARGO+HALLOWEEN" },
-  { id: 2, title: "Watchmen", category: "Cómics", description: "La novela gráfica fundamental de Alan Moore y Dave Gibbons.", price: 32500, image: "https://placehold.co/600x420/202536/f2b84b?text=WATCHMEN" },
-  { id: 3, title: "Spider-Man: Blue", category: "Cómics", description: "Una emotiva historia del trepamuros de Marvel.", price: 24900, image: "https://placehold.co/600x420/202536/f2b84b?text=SPIDER-MAN%0ABLUE" },
-  { id: 4, title: "Berserk - Edición manga", category: "Manga", description: "Fantasía oscura, aventuras y una edición para coleccionar.", price: 21900, image: "https://placehold.co/600x420/202536/f2b84b?text=BERSERK" },
-  { id: 5, title: "Akira - Volumen 1", category: "Manga", description: "El clásico de ciencia ficción creado por Katsuhiro Otomo.", price: 26500, image: "https://placehold.co/600x420/202536/f2b84b?text=AKIRA" },
-  { id: 6, title: "El Hobbit", category: "Libros", description: "La aventura fantástica de J. R. R. Tolkien.", price: 18900, image: "https://placehold.co/600x420/202536/f2b84b?text=EL+HOBBIT" },
+  { id: 1, title: "Batman: El largo Halloween", category: "Cómics", description: "Una historia clásica de misterio y crimen en Gotham.", price: 28900, image: "https://covers.openlibrary.org/b/isbn/9781401232597-L.jpg" },
+  { id: 2, title: "Watchmen", category: "Cómics", description: "La novela gráfica fundamental de Alan Moore y Dave Gibbons.", price: 32500, image: "https://covers.openlibrary.org/b/isbn/9781401245252-L.jpg" },
+  { id: 3, title: "Spider-Man: Blue", category: "Cómics", description: "Una emotiva historia del trepamuros de Marvel.", price: 24900, image: "https://covers.openlibrary.org/b/isbn/9780785110713-L.jpg" },
+  { id: 4, title: "Berserk - Edición manga", category: "Manga", description: "Fantasía oscura, aventuras y una edición para coleccionar.", price: 21900, image: "https://covers.openlibrary.org/b/isbn/9781593070205-L.jpg" },
+  { id: 5, title: "Akira - Volumen 1", category: "Manga", description: "El clásico de ciencia ficción creado por Katsuhiro Otomo.", price: 26500, image: "https://covers.openlibrary.org/b/isbn/9781935429005-L.jpg" },
+  { id: 6, title: "El Hobbit", category: "Libros", description: "La aventura fantástica de J. R. R. Tolkien.", price: 18900, image: "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg" },
   { id: 7, title: "Figura de acción: Caballero de Gotham", category: "Figuras", description: "Figura articulada de colección inspirada en el vigilante de Gotham.", price: 45900, image: "https://placehold.co/600x420/202536/f2b84b?text=FIGURA%0ACABALLERO+DE+GOTHAM" },
   { id: 8, title: "Figura de acción: Héroe arácnido", category: "Figuras", description: "Figura articulada para exhibir en tu colección.", price: 38900, image: "https://placehold.co/600x420/202536/f2b84b?text=HEROE%0AARACNIDO" },
   { id: 9, title: "Figura de colección: Guerrero Saiyajin", category: "Figuras", description: "Figura de colección inspirada en el universo del anime.", price: 52900, image: "https://placehold.co/600x420/202536/f2b84b?text=GUERRERO%0ASAIYAJIN" },
