@@ -9,12 +9,12 @@ const geekProducts = [
   { id: 4, title: "Berserk - Edición manga", category: "Manga", description: "Fantasía oscura, aventuras y una edición para coleccionar.", price: 21900, image: "https://covers.openlibrary.org/b/isbn/9781593070205-L.jpg" },
   { id: 5, title: "Akira - Volumen 1", category: "Manga", description: "El clásico de ciencia ficción creado por Katsuhiro Otomo.", price: 26500, image: "https://covers.openlibrary.org/b/isbn/9781935429005-L.jpg" },
   { id: 6, title: "El Hobbit", category: "Libros", description: "La aventura fantástica de J. R. R. Tolkien.", price: 18900, image: "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg" },
-  { id: 7, title: "Figura de acción: Caballero de Gotham", category: "Figuras", description: "Figura articulada de colección inspirada en el vigilante de Gotham.", price: 45900, image: "https://placehold.co/600x420/202536/f2b84b?text=FIGURA%0ACABALLERO+DE+GOTHAM" },
-  { id: 8, title: "Figura de acción: Héroe arácnido", category: "Figuras", description: "Figura articulada para exhibir en tu colección.", price: 38900, image: "https://placehold.co/600x420/202536/f2b84b?text=HEROE%0AARACNIDO" },
-  { id: 9, title: "Figura de colección: Guerrero Saiyajin", category: "Figuras", description: "Figura de colección inspirada en el universo del anime.", price: 52900, image: "https://placehold.co/600x420/202536/f2b84b?text=GUERRERO%0ASAIYAJIN" },
-  { id: 10, title: "Taza pixel art", category: "Accesorios", description: "Taza temática para acompañar tus sesiones de lectura y gaming.", price: 12500, image: "https://placehold.co/600x420/202536/f2b84b?text=TAZA%0APIXEL+ART" },
-  { id: 11, title: "Cuaderno de aventuras", category: "Accesorios", description: "Cuaderno para notas, dibujos y campañas de rol.", price: 9800, image: "https://placehold.co/600x420/202536/f2b84b?text=CUADERNO%0AGEEK" },
-  { id: 12, title: "Póster universo fantástico", category: "Accesorios", description: "Lámina decorativa para darle personalidad a tu espacio.", price: 14500, image: "https://placehold.co/600x420/202536/f2b84b?text=POSTER%0AFANTASTICO" }
+  { id: 7, title: "Figura de acción: Caballero de Gotham", category: "Figuras", description: "Figura articulada de colección inspirada en el vigilante de Gotham.", price: 45900, image: "https://picsum.photos/seed/camelot-batman-figure/600/420" },
+  { id: 8, title: "Figura de acción: Héroe arácnido", category: "Figuras", description: "Figura articulada para exhibir en tu colección.", price: 38900, image: "https://picsum.photos/seed/camelot-spiderman-figure/600/420" },
+  { id: 9, title: "Figura de colección: Guerrero Saiyajin", category: "Figuras", description: "Figura de colección inspirada en el universo del anime.", price: 52900, image: "https://picsum.photos/seed/camelot-goku-figure/600/420" },
+  { id: 10, title: "Taza pixel art", category: "Accesorios", description: "Taza temática para acompañar tus sesiones de lectura y gaming.", price: 12500, image: "https://picsum.photos/seed/camelot-geek-mug/600/420" },
+  { id: 11, title: "Cuaderno de aventuras", category: "Accesorios", description: "Cuaderno para notas, dibujos y campañas de rol.", price: 9800, image: "https://picsum.photos/seed/camelot-geek-notebook/600/420" },
+  { id: 12, title: "Póster universo fantástico", category: "Accesorios", description: "Lámina decorativa para darle personalidad a tu espacio.", price: 14500, image: "https://picsum.photos/seed/camelot-fantasy-poster/600/420" }
 ];
 
 const productGrid = document.getElementById("productGrid");
